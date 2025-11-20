@@ -1,8 +1,8 @@
 import React from 'react';
-import UserList from './Components/UserList';
-import UserList2 from './Components/UserList2';
-import UserList3 from './Components/UserList3';
-import UserList4 from './Components/UserList4';
+import UserList from './Components/Get method/UserList';
+import UserList2 from './Components/Get method/UserList2';
+import UserList3 from './Components/Get method/UserList3';
+import UserList4 from './Components/Get method/UserList4';
 
 const App = () => {
   return (
